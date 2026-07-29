@@ -1,0 +1,47 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["d9b147e6986501a5.olean"],
+  "m": false,
+  "i": "28f8cad97a169eb4.ilean",
+  "c": "e85a1c86861b33c4.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\Randomstrasse_101\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\build\\lib\\lean c:\\Users\\22588\\.elan\\toolchains\\leanprover--lean4---v4.32.0\\bin\\lean.exe D:\\Randomstrasse_101\\PhaseRetrieval\\Slice.lean -o D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\Slice.olean -i D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\Slice.ilean -c D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\Slice.c --setup D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\Slice.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "PhaseRetrieval/Slice.lean:61:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.trace_mul_tangentQ₀`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Slice.lean:114:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.hermitian_diag_im_eq_zero`:\n  [Fintype κ]\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype κ] [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Slice.lean:346:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.sigma_tangent_dimension_eq_four_M_sub_five`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"}],
+ "inputs":
+ [["PhaseRetrieval.Slice:deps",
+   [["deps",
+     [["PhaseRetrieval/PhaseRetrieval:extraDep",
+       [["@PhaseRetrieval:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["PhaseRetrieval.Lemma31 transitive imports (legacy)",
+         "568405518a1ac5df"],
+        ["PhaseRetrieval.Lemma31:importAllArts", "86ca72abf3efcfd7"],
+        ["Mathlib.LinearAlgebra.Matrix.Trace transitive imports (legacy)",
+         "3cee2407a0fe75ef"],
+        ["Mathlib.LinearAlgebra.Matrix.Trace:importAllArts",
+         "8da05629bb6ec7c5"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.32.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+   "5d4a267a1ba5cafb"],
+  ["D:\\Randomstrasse_101\\PhaseRetrieval\\Slice.lean", "0b87efeb0a8adcda"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: PhaseRetrieval.Slice", "f1618a96ce9741db"],
+  ["Package.id?: (some PhaseRetrieval)", "56170d74ef2e2049"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "aff7617fa9ce16d7"}

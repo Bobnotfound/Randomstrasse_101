@@ -1,0 +1,61 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["f6ffbeafb5ce42ea.olean"],
+  "m": false,
+  "i": "fa9572a58014fbe3.ilean",
+  "c": "3639044dfb149703.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\Randomstrasse_101\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\build\\lib\\lean c:\\Users\\22588\\.elan\\toolchains\\leanprover--lean4---v4.32.0\\bin\\lean.exe D:\\Randomstrasse_101\\PhaseRetrieval\\Lemma61_08.lean -o D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\Lemma61_08.olean -i D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\Lemma61_08.ilean -c D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\Lemma61_08.c --setup D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\Lemma61_08.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:149:8: automatically included section variable(s) unused in theorem `PhaseRetrieval.tangentC_zero`:\n  [Fintype κ]\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype κ] [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:276:6: This simp argument is unused:\n  starRingEnd_apply\n\nHint: Omit it from the simp argument list.\n  simp only [lemma61SliceParam, Matrix.add_apply, tangentQuadratic, tangentCubic,\n  ̲  ̲ ̲ ̲Matrix.mul_apply, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵\n  ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵t̵a̵r̵R̵i̵n̵g̵E̵n̵d̵_̵a̵p̵p̵l̵y̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:283:6: This simp argument is unused:\n  starRingEnd_apply\n\nHint: Omit it from the simp argument list.\n  simp only [lemma61SliceParam, Matrix.add_apply, tangentQuadratic, tangentCubic,\n  ̲  ̲ ̲ ̲Matrix.mul_apply, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵\n  ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵t̵a̵r̵R̵i̵n̵g̵E̵n̵d̵_̵a̵p̵p̵l̵y̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:338:34: This simp argument is unused:\n  starRingEnd_apply\n\nHint: Omit it from the simp argument list.\n  simp only [tangentQuadratic, Matrix.mul_apply, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵s̵t̵a̵r̵R̵i̵n̵g̵E̵n̵d̵_̵a̵p̵p̵l̵y̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:358:34: This simp argument is unused:\n  starRingEnd_apply\n\nHint: Omit it from the simp argument list.\n  simp only [tangentQuadratic, Matrix.mul_apply, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵s̵t̵a̵r̵R̵i̵n̵g̵E̵n̵d̵_̵a̵p̵p̵l̵y̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/Lemma61_08.lean:386:34: This simp argument is unused:\n  starRingEnd_apply\n\nHint: Omit it from the simp argument list.\n  simp only [tangentCubic, Matrix.mul_apply, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵s̵t̵a̵r̵R̵i̵n̵g̵E̵n̵d̵_̵a̵p̵p̵l̵y̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"}],
+ "inputs":
+ [["PhaseRetrieval.Lemma61_08:deps",
+   [["deps",
+     [["PhaseRetrieval/PhaseRetrieval:extraDep",
+       [["@PhaseRetrieval:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["PhaseRetrieval.Proposition53_07 transitive imports (legacy)",
+         "c464f9db51506b2f"],
+        ["PhaseRetrieval.Proposition53_07:importAllArts", "5544f734f8a4bca0"],
+        ["Mathlib.Analysis.Calculus.ImplicitContDiff transitive imports (legacy)",
+         "7552e764da9edd56"],
+        ["Mathlib.Analysis.Calculus.ImplicitContDiff:importAllArts",
+         "09290dda9f156e60"],
+        ["Mathlib.Analysis.Matrix.Normed transitive imports (legacy)",
+         "cb80aeab5e21ca72"],
+        ["Mathlib.Analysis.Matrix.Normed:importAllArts",
+         "8b328f90be8989f3"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.32.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+   "5d4a267a1ba5cafb"],
+  ["D:\\Randomstrasse_101\\PhaseRetrieval\\Lemma61_08.lean",
+   "c030a6f994eb359e"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: PhaseRetrieval.Lemma61_08", "f0af14651379e5fa"],
+  ["Package.id?: (some PhaseRetrieval)", "56170d74ef2e2049"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "6273f74f5ce39a7f"}

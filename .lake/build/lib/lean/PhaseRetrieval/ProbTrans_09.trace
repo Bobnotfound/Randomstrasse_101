@@ -1,0 +1,51 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["12d4cee57bbd03ca.olean"],
+  "m": false,
+  "i": "26f0ac3110de8dd0.ilean",
+  "c": "ecf590f69fd10253.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\Randomstrasse_101\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\build\\lib\\lean c:\\Users\\22588\\.elan\\toolchains\\leanprover--lean4---v4.32.0\\bin\\lean.exe D:\\Randomstrasse_101\\PhaseRetrieval\\ProbTrans_09.lean -o D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\ProbTrans_09.olean -i D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\ProbTrans_09.ilean -c D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\ProbTrans_09.c --setup D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\ProbTrans_09.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "PhaseRetrieval/ProbTrans_09.lean:82:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.intensity_frameRightMul`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/ProbTrans_09.lean:155:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.lemma73_grassmannian_probability_positive`:\n  [MeasurableSpace Frame]\n  [OpensMeasurableSpace Frame]\n  [OpensMeasurableSpace Grass]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [MeasurableSpace Frame] [OpensMeasurableSpace Frame] [OpensMeasurableSpace Grass] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/ProbTrans_09.lean:169:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.lemma73_every_representative_bad`:\n  [TopologicalSpace Frame]\n  [MeasurableSpace Frame]\n  [OpensMeasurableSpace Frame]\n  [TopologicalSpace Grass]\n  [MeasurableSpace Grass]\n  [OpensMeasurableSpace Grass]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace\n  Frame] [MeasurableSpace\n  Frame] [OpensMeasurableSpace\n  Frame] [TopologicalSpace Grass] [MeasurableSpace Grass] [OpensMeasurableSpace Grass] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/ProbTrans_09.lean:179:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.injectivity_probability_lt_one`:\n  [TopologicalSpace Frame]\n  [OpensMeasurableSpace Frame]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace Frame] [OpensMeasurableSpace Frame] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"}],
+ "inputs":
+ [["PhaseRetrieval.ProbTrans_09:deps",
+   [["deps",
+     [["PhaseRetrieval/PhaseRetrieval:extraDep",
+       [["@PhaseRetrieval:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["PhaseRetrieval.Core_00 transitive imports (legacy)",
+         "caa8b504de5f6c09"],
+        ["PhaseRetrieval.Core_00:importAllArts", "5ca74f2fed54f04b"],
+        ["Mathlib.MeasureTheory.Measure.OpenPos transitive imports (legacy)",
+         "f9794432b8fcecc3"],
+        ["Mathlib.MeasureTheory.Measure.OpenPos:importAllArts",
+         "e961e9f33ccd4d99"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.32.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+   "5d4a267a1ba5cafb"],
+  ["D:\\Randomstrasse_101\\PhaseRetrieval\\ProbTrans_09.lean",
+   "b8f9cc8ba9a2ff68"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: PhaseRetrieval.ProbTrans_09", "a9f77f07e7144821"],
+  ["Package.id?: (some PhaseRetrieval)", "56170d74ef2e2049"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "139c781a326b1c5c"}

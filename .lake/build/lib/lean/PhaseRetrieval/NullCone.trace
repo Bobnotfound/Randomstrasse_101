@@ -1,0 +1,43 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["9d0415c71e39fdc2.olean"],
+  "m": false,
+  "i": "79c8ef74e6a2a7c2.ilean",
+  "c": "feb241f9a8f736e7.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\Randomstrasse_101\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;D:\\Randomstrasse_101\\.lake\\build\\lib\\lean c:\\Users\\22588\\.elan\\toolchains\\leanprover--lean4---v4.32.0\\bin\\lean.exe D:\\Randomstrasse_101\\PhaseRetrieval\\NullCone.lean -o D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\NullCone.olean -i D:\\Randomstrasse_101\\.lake\\build\\lib\\lean\\PhaseRetrieval\\NullCone.ilean -c D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\NullCone.c --setup D:\\Randomstrasse_101\\.lake\\build\\ir\\PhaseRetrieval\\NullCone.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "PhaseRetrieval/NullCone.lean:38:8: automatically included section variable(s) unused in theorem `PhaseRetrieval.mem_zeroCone_iff`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/NullCone.lean:43:8: automatically included section variable(s) unused in theorem `PhaseRetrieval.mem_puncturedZeroCone_iff`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "PhaseRetrieval/NullCone.lean:55:0: automatically included section variable(s) unused in theorem `PhaseRetrieval.nullConeQuadratic_eq`:\n  [DecidableEq κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"}],
+ "inputs":
+ [["PhaseRetrieval.NullCone:deps",
+   [["deps",
+     [["PhaseRetrieval/PhaseRetrieval:extraDep",
+       [["@PhaseRetrieval:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["PhaseRetrieval.Slice transitive imports (legacy)",
+         "56dcf9a0cb1f0863"],
+        ["PhaseRetrieval.Slice:importAllArts", "21c1b7b0c753f2a6"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.32.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+   "5d4a267a1ba5cafb"],
+  ["D:\\Randomstrasse_101\\PhaseRetrieval\\NullCone.lean", "7ad60a381b73aaa9"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: PhaseRetrieval.NullCone", "60edd935ae055360"],
+  ["Package.id?: (some PhaseRetrieval)", "56170d74ef2e2049"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "954915f1427925b4"}
