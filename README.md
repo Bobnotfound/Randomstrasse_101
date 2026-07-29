@@ -1,7 +1,6 @@
 # Proof of Randomstrasse 101 19(a) in Lean
 
-This repository contains a Lean 4 formalization of a proof about complex phase
-retrieval, i.e. Randomstrasse 101 19(a).
+This repository contains a Lean 4 formalization of a proof about Randomstrasse 101 19(a).
 
 In phase retrieval, a complex vector `x` must be recovered from the squared
 absolute values of the entries of `|A x|`.
@@ -40,7 +39,7 @@ _08_Lemma61.lean
 _09_ProbTrans.lean
 ```
 
-The root file `PhaseRetrieval.lean` only imports the final module. The experimental file `Scratch.lean` is not part of the formal proof. The pdf file `ProogOnly.pdf` contains the rough proof of the conjecture.
+The root file `PhaseRetrieval.lean` only imports the final module. The pdf file `ProogOnly.pdf` contains the rough proof of the conjecture.
 
 ## Building the project
 
