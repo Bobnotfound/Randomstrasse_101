@@ -1,13 +1,6 @@
-# Proof of Randomstrasse 101 19(a) in Lean
+# Formalized Proof of Randomstrasse 101 19(a) in Lean
 
 This repository contains a Lean 4 formalization of a proof about Randomstrasse 101 19(a).
-
-In phase retrieval, a complex vector `x` must be recovered from the squared
-absolute values of the entries of `|A x|`.
-
-Vectors that differ only by a global complex phase are regarded as equivalent.
-The main question studied here is whether this measurement map is injective
-when `A` has `4M - 5` rows.
 
 ## What is formalized?
 
@@ -39,7 +32,7 @@ _08_Lemma61.lean
 _09_ProbTrans.lean
 ```
 
-The root file `PhaseRetrieval.lean` only imports the final module. The pdf file `ProogOnly.pdf` contains the rough proof of the conjecture.
+The root file `PhaseRetrieval.lean` only imports the final module. The pdf file `ProofOnly.pdf` contains a rough proof of the conjecture.
 
 ## Building the project
 
